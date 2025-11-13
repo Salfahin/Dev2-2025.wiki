@@ -9,8 +9,8 @@
 ### Membres du groupe
 - *Étudiant 1 — Nom à compléter*  
 - *Étudiant 2 — Daniel Guimaraes*  
-- *Étudiant 3 — *  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 3 — Augustin Dubois*  
+- *Étudiant 4 — Sébastien Carlier*
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
