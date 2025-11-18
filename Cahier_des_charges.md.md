@@ -30,8 +30,28 @@ Traçabilité complète pour faciliter les audits.
 Réduction des doublons ou dossiers perdus.*
 
 ## 3. Périmètre et limites
-*Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
 
+### 3.1. Fonctionnalités incluses
+
+- Interface graphique **simple** (widgets de base).
+- Gestion des données en **local** via fichiers (CSV / JSON / TXT).
+- Actions de base :
+  - Ajouter
+  - Afficher
+  - Modifier
+  - Supprimer
+
+---
+
+### 3.2. Fonctionnalités non incluses
+
+- Interface graphique avancée (thèmes, animations, styles complexes).
+- Aucune base de données.
+- Application **non disponible sur mobile**.
+- Pas de fonctionnalités réseau (pas d’API, pas d’accès internet).
+- Pas d’images (pas d’icônes, logos, etc.).
+
+---
 ## 4. Fonctionnalités attendues
 **4.1 Création d’une nouvelle affaire**
 
