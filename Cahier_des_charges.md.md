@@ -4,7 +4,7 @@
 ## 1. Contexte et définition du problème
 *Le projet concerne la création d'une application destinée à des professionnels chargés de gérer, suivre et traiter des affaires (enquêtes) internes. Ces utilisateurs peuvent être des enquêteurs, des agents de terrain, des analystes ou des responsables d’un service dédié au suivi des dossiers.*
 
-<br><br>Problème actuel : Absence de centralisation des informations, difficulté à retrouver rapidement une affaire particulière, erreurs manuelles fréquentes et absence d’automatisation et aucun système clair de classification, d’archivage et de réouverture.
+<br>Problème actuel : Absence de centralisation des informations, difficulté à retrouver rapidement une affaire particulière, erreurs manuelles fréquentes et absence d’automatisation et aucun système clair de classification, d’archivage et de réouverture.
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
