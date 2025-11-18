@@ -51,6 +51,20 @@ Réduction des doublons ou dossiers perdus.*
 - Pas de fonctionnalités réseau (pas d’API, pas d’accès internet).
 - Pas d’images (pas d’icônes, logos, etc.).
 
+### 3.3. Utilisateurs cibles
+
+- **Utilisateurs principaux :**
+  - Enquêteurs  
+  - Techniciens  
+  - Analystes  
+
+- **Utilisateurs secondaires :**
+  - Agents de terrain
+  - Chefs de service  
+
+- **Utilisateurs potentiels :**
+  - Détectives privés
+
 ---
 ## 4. Fonctionnalités attendues
 **4.1 Création d’une nouvelle affaire**
