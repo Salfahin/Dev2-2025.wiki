@@ -19,9 +19,9 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
-- *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
-- *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
+- *[Validation Étudiant 1 – Nom](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-1)*
+- *[Validation Étudiant 2 – Nom](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-2)*
+- *[Validation Étudiant 3 – Nom](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-3)*
 - *[Validation Étudiant 4 – Carlier](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-4)*
 
 ---
