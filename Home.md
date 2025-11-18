@@ -23,7 +23,7 @@
 
 - *[Validation Étudiant 1 – Nom](./Validation-Etudiant-1.md)*
 - *[Validation Étudiant 2 – Nom](./Validation-Etudiant-2.md)*
-- *[Validation Étudiant 3 – Nom](./Validation-Etudiant-3.md)*
+- *[Validation Étudiant 3 – Dubois](./Validation-Etudiant-3.md)*
 - *[Validation Étudiant 4 – Carlier](./Validation-Etudiant-4.md)*
 
 ---
