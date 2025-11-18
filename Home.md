@@ -13,7 +13,9 @@
 - *Étudiant 4 — Sébastien Carlier*
 
 ### Sujet du groupe
-> *Décrire brièvement le sujet du projet.*
+> *L’application s’ouvre sur une interface permettant de créer une nouvelle affaire : on y encode la date et l’heure, le lieu, le type d’affaire, le premier agent, les photos, l’état et un résumé. En dessous, s’affichent les affaires en cours, à surveiller et gelées, différenciées par un code couleur, une icône de type et la date du dernier mouvement. En cliquant sur une affaire, on accède à toutes les informations, avec la possibilité d’ajouter des éléments ou de la clôturer (avec note, suite à donner, résumé automatique et confirmation).
+
+Une seconde interface regroupe les affaires classées, triées par date de clôture, type ou zone géographique. En ouvrant une affaire classée, on voit le rapport et on peut la rouvrir. Une barre de recherche permet également de retrouver une affaire via des mots-clés.*
 
 ---
 
