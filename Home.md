@@ -51,7 +51,7 @@
 
 #### 2.1 Diagrammes de classes
 *(++) Les diagrammes UML sont corrects et répondent au besoin.*
-
+[lien vers le diagramme UML](./Graphique_UML.md)
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
 
