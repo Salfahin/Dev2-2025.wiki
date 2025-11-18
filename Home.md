@@ -20,9 +20,9 @@
 ## Validations individuelles
 
 - *[Validation Étudiant 1 – Nom](./Validation-Etudiant-1.md)*
-- *[Validation Étudiant 2 – Nom](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-2)*
-- *[Validation Étudiant 3 – Nom](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-3)*
-- *[Validation Étudiant 4 – Carlier](https://github.com/Salfahin/Dev2-2025/wiki/Validation-Etudiant-4)*
+- *[Validation Étudiant 2 – Nom](./Validation-Etudiant-2.md)*
+- *[Validation Étudiant 3 – Nom](./Validation-Etudiant-3.md)*
+- *[Validation Étudiant 4 – Carlier](./Validation-Etudiant-4.md)*
 
 ---
 
@@ -33,7 +33,7 @@
 #### 1.1 Cahier des Charges
 *Exprime un besoin client de manière claire et précise.*
 
-[Lien vers le cahier des charges](https://github.com/Salfahin/Dev2-2025/wiki/Cahier_des_charges)
+[Lien vers le cahier des charges](./Cahier_des_charges.md)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
