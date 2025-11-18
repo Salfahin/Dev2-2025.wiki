@@ -7,7 +7,7 @@
 <br>*Problème actuel : Absence de centralisation des informations, difficulté à retrouver rapidement une affaire particulière, erreurs manuelles fréquentes, absence d’automatisation et aucun système clair de classification, d’archivage et de réouverture.*
 
 ## 2. Objectifs du projet
-*2.1 Objectifs principaux*
+**2.1 Objectifs principaux**
 
 *Centraliser toutes les affaires dans une plateforme unique.
 Permettre la création structurée d’une affaire.
@@ -15,13 +15,13 @@ Offrir une visualisation claire des affaires en cours, à surveiller, gelées ou
 Garantir la traçabilité des actions et des statuts.
 Faciliter l’ajout d’éléments (notes, photos, mouvements).*
 
-*2.2 Objectifs secondaires*
+**2.2 Objectifs secondaires**
 
 *Améliorer la productivité et réduire les erreurs.
 Offrir des tableaux de suivi visuellement intuitifs.
 Simplifier l’archivage et la réouverture.*
 
-*2.3 Bénéfices attendus*
+**2.3 Bénéfices attendus**
 
 *Gain de temps dans la création et le traitement des dossiers.
 Meilleure organisation des données.
