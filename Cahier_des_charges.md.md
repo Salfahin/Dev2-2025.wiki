@@ -33,9 +33,85 @@ Réduction des doublons ou dossiers perdus.*
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
 
 ## 4. Fonctionnalités attendues
-*Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
-Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
-Si pertinent, des maquettes peuvent aider.*
+**4.1 Création d’une nouvelle affaire**
+
+*Utilisateur : agent/enquêteur
+Objectif : ajouter une nouvelle affaire de manière structurée.
+Champs nécessaires :*
+
+*Titre
+Date et heure de création
+Lieu
+Type d’affaire (menu déroulant configurable)
+Premier agent en charge
+Description / résumé initial
+Statut initial (en cours / à surveiller / gelée)
+Possibilité d’ajouter des photos et documents
+Zone géographique (préconfigurée ou libre)
+Résultat attendu : une affaire est enregistrée, horodatée et accessible immédiatement par l’équipe.*
+
+**4.2 Tableau des affaires actives**
+
+*L’interface doit présenter une liste claire et hiérarchisée des affaires :*
+
+*Affaires en cours
+Affaires à surveiller
+Affaires gelées*
+
+*Avec :*
+
+*Codes couleurs distinctifs
+Icônes associées
+Date du dernier mouvement affichée
+Filtrage : type, date, agent, statut
+Tri personnalisable*
+
+**4.3 Consultation détaillée d’une affaire**
+
+*Contenu attendu :*
+
+*Informations générales (type, date, agent…)
+Chronologie complète des mouvements (historique des actions)
+Personnes impliquées (rôle, lien, suivi)
+Notes et commentaires ajoutés
+Pièces jointes (photos, vidéos, documents)
+Bouton Ajouter un élément : note, média, changement de statut
+Bouton Clôture de l'affaire*
+
+**4.4 Clôture d’une affaire**
+
+*L’utilisateur doit pouvoir :*
+
+*Ajouter une note de clôture
+Déclencher la génération d’un résumé automatique basé sur l’historique
+Confirmer la clôture (double confirmation)
+L’affaire bascule dans les affaires classées
+/!\ Affaires classées non-modifiable*
+
+**4.5 Interface des affaires classées**
+
+*Fonctionnalités :*
+
+*Tri par date de clôture, type d’affaire, zone géographique
+Accès à l’historique complet et au résumé
+Bouton “Rouvrir” permettant de réactiver une affaire*
+
+**4.6 Moteur de recherche horizontal**
+
+*Caractéristiques :* 
+
+*Barre de recherche visible en permanence
+Recherche par mots-clés
+Recherche sur : titres, résumés, notes, lieux, agents, types
+Suggestions automatiques*
+
+**4.7 Réouverture d’une affaire classée**
+
+*Permet :*
+
+*Modification du statut (revient en “en cours”)
+Ajout d’un commentaire obligatoire expliquant la réouverture
+Horodatage automatique*
 
 ## 5. Contraintes techniques et autres
 *Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
