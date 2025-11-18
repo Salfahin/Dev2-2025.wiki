@@ -2,7 +2,9 @@
 *Voici une proposition de template à compléter pour le cahier des charges. Vous pouvez l'adapter.*
 
 ## 1. Contexte et définition du problème
-*Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
+*Le projet concerne la création d'une application destinée à des professionnels chargés de gérer, suivre et traiter des affaires (enquêtes) internes. Ces utilisateurs peuvent être des enquêteurs, des agents de terrain, des analystes ou des responsables d’un service dédié au suivi des dossiers.*
+
+<br><br>Problème actuel : Absence de centralisation des informations, difficulté à retrouver rapidement une affaire particulière, erreurs manuelles fréquentes et absence d’automatisation et aucun système clair de classification, d’archivage et de réouverture.
 
 ## 2. Objectifs du projet
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
