@@ -11,8 +11,9 @@
 
 ### 1. Séance 1 — Cahier des charges
 
-*1. Contexte et définition du problème
-2. Objectifs du projet*
+*1. Contexte et définition du problème*
+*2. Objectifs du projet*
+*4. Fonctionnalités attendues*
 
 ---
 
