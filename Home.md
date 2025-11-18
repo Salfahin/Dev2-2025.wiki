@@ -42,6 +42,7 @@
 [Quentin](https://chatgpt.com/share/6915ed44-6228-8011-b4ae-4f9bf548447f)
 <br>[Sébastien](https://chatgpt.com/share/e/691c3437-2464-8004-949d-a069b5ebac56)
 <br>[Daniel](https://chatgpt.com/share/6915ea94-938c-800d-8840-b7325b93557a)
+<br>[Augustin](https://chatgpt.com/share/691c8e2d-5244-8008-aed3-6a36fd545367)
 ---
 
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
