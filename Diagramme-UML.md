@@ -10,7 +10,7 @@ classDiagram
         +string titre
         +string description
         +string typeAffaire
-        +string zoneGeographique
+        +string lieu
         +datetime dateCreation
         +Statut statut
         +List~PersonneImpliquee~ personnes
