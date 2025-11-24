@@ -22,7 +22,7 @@
 ## Validations individuelles
 
 - *[Validation Étudiant 1 – Quentin Henrard](./Validation-Etudiant-1.md)*
-- *[Validation Étudiant 2 – Nom](./Validation-Etudiant-2.md)*
+- *[Validation Étudiant 2 – Daniel Guimaraes](./Validation-Etudiant-2.md)*
 - *[Validation Étudiant 3 – Dubois](./Validation-Etudiant-3.md)*
 - *[Validation Étudiant 4 – Carlier](./Validation-Etudiant-4.md)*
 
