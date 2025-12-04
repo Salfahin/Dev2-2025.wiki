@@ -2,106 +2,127 @@
 
 ---
 
-## Nom de l’étudiant
-*Carlier, Sébastien*
+## Nom de l’étudiant  
+**Carlier, Sébastien**
 
 ---
 
-## Rédiger un cahier des charges fonctionnel
+# 1. Rédiger un cahier des charges fonctionnel
 
-### 1. Séance 1 — Cahier des charges
+## Séance 1 — Cahier des charges
 
-*1. Contexte et définition du problème*<br>
-*2. Objectifs du projet*<br>
-*4. Fonctionnalités attendues*
+### 1. Contexte et définition du problème  
+Dans le cahier des charges, j’ai rédigé la partie expliquant le **contexte du projet**, notamment :  
+- la nécessité de créer une application permettant de gérer des affaires,  
+- l’idée de simplifier la gestion manuelle via une interface logique,  
+- la définition du problème à résoudre.
 
----
+### 2. Objectifs du projet  
+J’ai rédigé la section présentant les **objectifs principaux** du projet :  
+- identifier les besoins fonctionnels,  
+- définir les fonctionnalités minimales de gestion des affaires,  
+- structurer clairement les attentes avant le développement.
 
-## Concevoir et modéliser une solution sur base d’un cahier des charges
-
-### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
-
----
-
-## Écrire une application Python, en suivant les bonnes pratiques de programmation
-
-### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 7. Séance 2 — Avancé
-*Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+### 4. Fonctionnalités attendues  
+Dans le cahier des charges, j’ai listé les fonctionnalités prévues, telles que :  
+- ajouter une affaire,  
+- afficher la liste des affaires,  
+- prévoir la suppression et la modification d’une affaire,  
+- organiser la gestion des données dans l’interface.
 
 ---
 
-## Valider le code produit
+# 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
-### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
-
----
-
-## Comprendre et participer à l’organisation d’un projet informatique
-
-### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
-
-### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+## Séance 1 — Diagramme UML  
+Aucun diagramme UML n’a encore été réalisé.  
+Cette étape sera effectuée lorsque la structure des données et des fonctionnalités sera stabilisée.
 
 ---
 
-## Bonus
+# 3. Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
-- *Description sous forme de User Story*
+## Séance 1 — Base OO  
+Le projet n’utilise **pas encore de classes**.  
+La structure actuelle est principalement procédurale et repose sur le fichier `main.py`.  
+Une transition vers une architecture orientée objet est prévue plus tard.
 
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
+🔗 Code actuel :  
+https://github.com/Salfahin/Dev2-2025/blob/main/main.py
 
 ---
 
-*Dernière mise à jour : [date]*
+## Séance 2 — @property  
+Aucun usage de `@property` n’est présent pour l’instant.  
+Cette fonctionnalité sera intégrée lorsque les classes seront mises en place.
+
+---
+
+## Séance 2 — Containers  
+Hormis quelques structures simples, aucun conteneur structuré (listes dédiées, dictionnaires métier, tuples, sets) n’a encore été implémenté.  
+Cette compétence sera mobilisée lors de la refactorisation en POO.
+
+---
+
+## Séance 2 — Exception  
+Aucune exception personnalisée n’a encore été créée.  
+Elles seront ajoutées ultérieurement pour gérer les erreurs métiers (ex. affaire introuvable).
+
+---
+
+## Séance 2 — Avancé  
+Aucune fonctionnalité avancée (expressions régulières, lambda, générateurs, décorateurs…) n’a encore été utilisée dans le projet.  
+Elles pourront être intégrées dans les futures étapes de développement.
+
+---
+
+# 4. Valider le code produit
+
+## Séance 3 — Spécifications et tests unitaires  
+Le projet ne contient pas encore de tests unitaires.  
+Des tests seront ajoutés lorsque la logique métier sera séparée de l’interface graphique.
+
+---
+
+# 5. Comprendre et participer à l’organisation d’un projet informatique
+
+## Séance 3 — Participation
+
+### En pratique  
+J’ai réalisé **la quasi-totalité du projet**, y compris :  
+- le développement du fichier `main.py`,  
+- la mise en place de l’interface utilisateur,  
+- la logique d’ajout et d’affichage des affaires.
+
+Fonctionnalités non réalisées par moi :  
+- le bouton **Modifier une affaire**,  
+- le bouton **Affaire classée**.
+
+Le projet est encore en cours de développement, certaines fonctionnalités restent à compléter.
+
+### Dans l’organisation  
+L’organisation générale (documentation avancée, UML, workflow Git structuré) n’a pas encore été mise en place.  
+La structuration se fait progressivement au fur et à mesure de l’avancement du projet.
+
+---
+
+## Séance 3 — Git  
+- Utilisation régulière de commits pour suivre l’évolution du code.  
+- Travail principalement sur la branche principale.  
+- GitHub utilisé pour héberger les fichiers et suivre l’évolution du projet.  
+- Le workflow Git reste simple car le projet est encore en cours.
+
+---
+
+# Bonus  
+Aucun élément bonus n’est applicable pour le moment.  
+Des ajouts pourront être faits lorsque :  
+- les classes seront implémentées,  
+- une architecture propre sera définie,  
+- des fonctionnalités avancées ou une interface améliorée seront ajoutées.
+
+---
+
+# Dernière mise à jour  
+*À compléter*
+
