@@ -64,8 +64,8 @@
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- *Différents parties de code*  
+- *Choix collectif de l'application*
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
