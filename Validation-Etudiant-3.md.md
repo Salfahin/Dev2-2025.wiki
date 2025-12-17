@@ -24,7 +24,7 @@
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Fonctionnalité des [affaires classées](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil.py) - Permet d'accéder à l'interface des affaires classées *
+Fonctionnalité des [affaires classées](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil.py) - Permet d'accéder à l'interface des affaires classées
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
