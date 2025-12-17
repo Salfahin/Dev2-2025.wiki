@@ -261,7 +261,31 @@ GitHub a été utilisé pour :
 ---
 
 # Bonus  
-Aucun élément bonus n’est applicable pour le moment.  
+
+### Quantité et qualité du travail
+
+### Concepts avancés utilisés
+Plusieurs concepts avancés ont été intégrés dans le projet, notamment :
+- l’utilisation de décorateurs (`@dataclass`, `@staticmethod`),
+- l’usage de fonctions lambda dans l’interface graphique,
+- la mise en place de tests unitaires,
+- l’utilisation d’interfaces (`Protocol`) pour découpler les composants,
+- une architecture en couches (vue, logique métier, stockage).
+
+### Apport personnel dans un projet de groupe
+Dans le cadre de ce projet de groupe, j’ai principalement contribué à :
+- la définition et la mise en place de l’architecture globale du projet,
+- l’organisation orientée objet,
+- la création d'une nouvelle affaire,
+- l'interface d'accueil,
+- le stockage en JSON,
+- l’implémentation et la structuration des tests unitaires.
+
+### Workflow Git et organisation
+Un workflow Git avec branches a été utilisé, notamment via une branche "Sébastien"
+
+### Script et application utilisable
+Le projet aboutit à une application fonctionnelle et utilisable sous forme de script Python, permettant la gestion complète des affaires via une interface graphique.
 
 ---
 
