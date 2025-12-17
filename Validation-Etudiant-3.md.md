@@ -24,8 +24,7 @@
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+*Fonctionnalité des [affaires classées]() - Permet d'accéder à l'interface des affaires classées *
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
