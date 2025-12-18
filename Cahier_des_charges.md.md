@@ -148,11 +148,11 @@ Ajout d’un commentaire obligatoire expliquant la réouverture
 Horodatage automatique*
 
 ## 5. Contraintes techniques et autres
-*Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
-et les contraintes de temps, budget ou maintenance.*
+*Utilisation de Python ≥ 3.10, GitHub*
 
 ## 6. Données, stockage et intégration
-*Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
+*Utilisation de classes, constantes, listes...*
+*Formats utilisés : JSON et la bibliothèque Tkinter*
 
 ## 7. Livrables et échéances
 *Lister les livrables attendus (code, documentation, rapport, démo) et les jalons du projet.*
@@ -162,7 +162,7 @@ et les contraintes de temps, budget ou maintenance.*
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
 
 ## 9. Ressources et responsabilités
-*Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
+*Chacun a fait des backlogs qu'on déplacent en "In progress" puis en "review". Un autre pouvait ensuite vérifier les reviews des autres.*
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
