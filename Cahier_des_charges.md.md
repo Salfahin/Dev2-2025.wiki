@@ -165,4 +165,4 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 *Chacun a fait des backlogs qu'on déplacent en "In progress" puis en "review". Un autre pouvait ensuite vérifier les reviews des autres.*
 
 ## 10. Annexes
-*Diagramme [UML]() du projet.*
+*Diagramme [UML](https://github.com/Salfahin/Dev2-2025/wiki/Diagramme-UML) du projet.*
