@@ -148,7 +148,34 @@ Ajout d’un commentaire obligatoire expliquant la réouverture
 Horodatage automatique*
 
 ## 5. Contraintes techniques et autres
-*Utilisation de Python ≥ 3.10, GitHub*
+**5.1 Langage et runtime**
+
+Python obligatoire
+
+Utilisation de from __future__ import annotations
+➜ nécessite Python ≥ 3.7 (idéalement ≥ 3.10 pour éviter les surprises de typage)
+
+**5.2 Interface graphique**
+
+Interface développée exclusivement avec Tkinter
+
+**5.3 Scroll global**
+
+Scroll implémenté via :
+
+-Canvas
+
+-Frame
+
+-bindings globaux <MouseWheel>, <Button-4>, <Button-5>
+
+Contraintes associées :
+
+Gestion différente selon OS :
+
+-Windows / macOS → MouseWheel
+
+-Linux → Button-4/Button-5
 
 ## 6. Données, stockage et intégration
 *Utilisation de classes, constantes, listes...*
