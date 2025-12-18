@@ -63,6 +63,8 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 
 -Mise en couleur des boutons et des titres depuis un fichier [thème](https://github.com/Salfahin/Dev2-2025/blob/main/gui/theme.py). Ces ajouts ont été implémenté dans la page d'[accueil](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil_view.py).
 
+-Fonctionnalité pour récupérer les [logs]() de l'application (actuellement non fonctionnels).
+
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
