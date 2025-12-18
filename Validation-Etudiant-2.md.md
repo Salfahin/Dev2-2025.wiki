@@ -3,24 +3,21 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
+*Guimaraes Daniel*
 
 ---
 
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+Je n’ai pas beaucoup travailler sur le cahier des charges, je me suis uniquement concentré sur le point 3.
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
+J'ai fait le premier diagramme UML(brouillon). Ce diagramme était destiné à avoir une idée du projet pour voir à quoi pourrait ressembler le code globalement
 
 ---
 
