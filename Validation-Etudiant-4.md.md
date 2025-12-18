@@ -215,7 +215,7 @@ Les tests couvrent :
 
 Les tests sont regroupés dans des classes dédiées (`TestAffaire`, `TestPersonne`, `TestAffaireService`, `TestStorageService`) 
 
-**[`Lien GitHub`](https://github.com/Salfahin/Dev2-2025/commit/b3653ef5517c8c00a45fedb5b7f8648648354c9b)** 
+**[`lien vers le dossier des tests`](https://github.com/Salfahin/Dev2-2025/tree/main/tests)** 
 
 ---
 
