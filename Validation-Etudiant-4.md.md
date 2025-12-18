@@ -35,7 +35,7 @@ Dans le cahier des charges, j’ai listé les fonctionnalités prévues, telles 
 # 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ## Séance 1 — Diagramme UML  
-Je n'ai pas participé au diagramme UML
+J'ai réalisé un diagramme reprennant l'ensemble des classes que j'ai crée, voici le commit [11c5ce2](https://github.com/Salfahin/Dev2-2025/wiki/Diagramme-UML/11c5ce2b0ad0f78bed63a5a6025f051515ff8d80)
 
 ---
 
