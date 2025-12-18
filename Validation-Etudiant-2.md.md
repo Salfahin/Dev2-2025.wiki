@@ -26,8 +26,6 @@ L’application repose sur une **architecture orientée objet** claire et struct
 
 - Définition de classes métiers telles que `Affaire` et `Personne`
 - Instanciation d’objets représentant des affaires et des personnes impliquées
-- Utilisation de méthodes associées aux objets (ex. calcul du nombre de victimes, suspects, témoins)
-- Séparation des responsabilités via des services (`AffaireService`, `StorageService`)
 
 👉 Lien GitHub : *à compléter*
 
@@ -106,6 +104,16 @@ Des tests unitaires ont été réalisés afin de vérifier la validité des trai
 - Gestion des dates impossibles dans la GUI et la CLI
 - Implémentation d’un **filtrage avancé cumulatif**
 
+En complément des fonctionnalités principales, j’ai également travaillé sur plusieurs **améliorations de détail**, visant à améliorer l’ergonomie et l’expérience utilisateur de l’application :
+
+- Possibilité de **supprimer une affaire** depuis l’interface
+- Gestion de la **suppression de personnes impliquées** lors de la modification d’une affaire
+- Ajout du **scroll à la molette** dans les différentes fenêtres popup (filtrage, sélection des personnes, modification)
+- Correction de comportements bloquants liés à l’affichage et à la navigation entre les fenêtres
+
+Ces ajustements, bien que discrets, contribuent à rendre l’application plus fluide, intuitive et robuste.
+
+
 ### Apport organisationnel
 - Harmonisation des comportements entre interface graphique et CLI
 
@@ -131,6 +139,9 @@ Git a été utilisé pour :
 - Filtrage multi-critères cumulatif avec bouton *Appliquer filtre*
 - Composant graphique personnalisé pour la **saisie de date et heure**
 - Architecture orientée objet cohérente et évolutive
+- Travail approfondi sur les **détails ergonomiques** de l’application (suppression dynamique, scroll fluide, gestion des fenêtres popup)
+- Amélioration de l’expérience utilisateur sans impacter la structure globale du projet
+
 
 👉 Liens GitHub : *à compléter*
 
