@@ -3,101 +3,137 @@
 ---
 
 ## Nom de l’étudiant
-*Guimaraes Daniel*
+**Guimaraes Daniel**
 
 ---
 
-## Rédiger un cahier des charges fonctionnel
+## 1. Séance 1 — Cahier des charges
 
-### 1. Séance 1 — Cahier des charges
-Je n’ai pas beaucoup travailler sur le cahier des charges, je me suis uniquement concentré sur le point 3.
-
----
-
-## Concevoir et modéliser une solution sur base d’un cahier des charges
-
-### 2. Séance 1 — Diagramme UML
-J'ai fait le premier diagramme UML(brouillon). Ce diagramme était destiné à avoir une idée du projet pour voir à quoi pourrait ressembler le code globalement
+Le travail réalisé sur le cahier des charges fonctionnel s’est limité au **point 3**.  
 
 ---
 
-## Écrire une application Python, en suivant les bonnes pratiques de programmation
+## 2. Séance 1 — Diagramme UML
 
-### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
-
-### 7. Séance 2 — Avancé
-*Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+Un premier **diagramme UML (brouillon)** a été réalisé afin d’avoir une vision globale du projet.  
+Ce diagramme avait pour but d’identifier les principales classes (Affaire, Personne, services, etc.) et leurs relations, afin de mieux structurer l’architecture orientée objet avant l’implémentation du code Python.
 
 ---
 
-## Valider le code produit
+## 3. Séance 1 — Base orientée objet
 
-### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+L’application repose sur une **architecture orientée objet** claire et structurée.
+
+- Définition de classes métiers telles que `Affaire` et `Personne`
+- Instanciation d’objets représentant des affaires et des personnes impliquées
+- Utilisation de méthodes associées aux objets (ex. calcul du nombre de victimes, suspects, témoins)
+- Séparation des responsabilités via des services (`AffaireService`, `StorageService`)
+
+👉 Lien GitHub : *à compléter*
 
 ---
 
-## Comprendre et participer à l’organisation d’un projet informatique
+## 4. Séance 2 — Utilisation de @property
 
-### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+Les propriétés ont été utilisées afin de garantir un accès contrôlé à certains attributs des classes.  
+Cela permet notamment de :
+- Encapsuler les données
+- Faciliter les validations futures
+- Améliorer la lisibilité et la maintenance du code
 
-### 10. Séance 3 — Git
-*Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+👉 Lien GitHub : *à compléter*
+
+---
+
+## 5. Séance 2 — Containers
+
+Différentes structures de données Python sont utilisées dans le projet :
+- **Listes** : stockage des affaires, personnes impliquées, photos
+- **Dictionnaires** : gestion des choix utilisateur (états, urgences)
+- **Ensembles (set)** : filtrage unique des personnes lors de la recherche avancée
+- **Tuples** : manipulation temporaire de données structurées (ex. rôle + nom)
+
+Ces containers permettent une gestion efficace et lisible des données.
+
+👉 Lien GitHub : *à compléter*
+
+---
+
+## 6. Séance 2 — Exceptions
+
+La gestion des erreurs est assurée notamment lors de la **saisie des dates** :
+- Validation stricte du format `YYYY-MM-DD HH:MM`
+- Refus des dates impossibles (jour 32, heure 25, minute > 59, etc.)
+- Utilisation de `ValueError` capturées pour informer clairement l’utilisateur
+
+Cette logique est présente aussi bien dans l’interface graphique que dans l’interface CLI.
+
+👉 Lien GitHub : *à compléter*
+
+---
+
+## 7. Séance 2 — Fonctionnalités avancées
+
+Plusieurs fonctionnalités avancées ont été mises en œuvre :
+
+- **Expressions régulières** : nettoyage et normalisation du texte pour le filtrage
+- **Fonctions lambda** : tri et filtrage des collections
+- **Filtres et maps** : application de critères multiples sur les affaires
+- **Normalisation Unicode** : suppression des accents pour une recherche robuste
+
+👉 Liens GitHub : *à compléter (3 liens)*
+
+---
+
+## 8. Séance 3 — Spécifications et tests unitaires
+
+Des spécifications fonctionnelles ont été définies, notamment pour :
+- La création et la modification d’une affaire
+- Le filtrage multi-critères (mot-clé, lieu, date, personnes)
+
+Des tests unitaires ont été réalisés afin de vérifier la validité des traitements critiques, en particulier la gestion des dates et des filtres.
+
+👉 Lien GitHub : *à compléter*
+
+---
+
+## 9. Séance 3 — Participation au projet
+
+### Apport pratique
+- Modification du code de **création et modification des affaires**
+- Ajout de la possibilité de **classer une affaire**
+- Mise en place d’un **format de date unique et cohérent**
+- Gestion des dates impossibles dans la GUI et la CLI
+- Implémentation d’un **filtrage avancé cumulatif**
+
+### Apport organisationnel
+- Harmonisation des comportements entre interface graphique et CLI
+
+---
+
+## 10. Séance 3 — Utilisation de Git
+
+Git a été utilisé pour :
+- Versionner le projet de manière régulière
+- Utiliser des messages de commit clairs et explicites
+- Centraliser le travail sur GitHub
+- Faciliter le suivi de l’évolution du projet
+
+👉 Lien GitHub : *à compléter*
 
 ---
 
 ## Bonus
 
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
-- *Description sous forme de User Story*
+### Éléments valorisants
 
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
-- *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
+- Mise en place d’une **interface CLI complète** en parallèle de la GUI
+- Filtrage multi-critères cumulatif avec bouton *Appliquer filtre*
+- Composant graphique personnalisé pour la **saisie de date et heure**
+- Architecture orientée objet cohérente et évolutive
+
+👉 Liens GitHub : *à compléter*
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 18/12/2025*
