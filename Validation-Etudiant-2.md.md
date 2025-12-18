@@ -20,24 +20,16 @@ Ce diagramme avait pour but d’identifier les principales classes (Affaire, Per
 
 ---
 
-## 3. Séance 1 — Base orientée objet
-
-L’application repose sur une **architecture orientée objet** claire et structurée.
-
-- Définition de classes métiers telles que `Affaire` et `Personne`
-- Instanciation d’objets représentant des affaires et des personnes impliquées
+### 3. Séance 1 — Base OO
+*Principes orienté-objet : définir, instancier et utiliser.*  
+*→ Ajouter le lien GitHub correspondant.*
 
 👉 Lien GitHub : *à compléter*
 
 ---
 
-## 4. Séance 2 — Utilisation de @property
-
-Les propriétés ont été utilisées afin de garantir un accès contrôlé à certains attributs des classes.  
-Cela permet notamment de :
-- Encapsuler les données
-- Faciliter les validations futures
-- Améliorer la lisibilité et la maintenance du code
+## 4. Séance 2 — @property
+Je n'ai pas utlisé de décorateur @property
 
 👉 Lien GitHub : *à compléter*
 
