@@ -133,6 +133,7 @@ Git a été utilisé pour :
 - Architecture orientée objet cohérente et évolutive
 - Travail approfondi sur les **détails ergonomiques** de l’application (suppression dynamique, scroll fluide, gestion des fenêtres popup)
 - Amélioration de l’expérience utilisateur sans impacter la structure globale du projet
+- Utilisation d'une branche en parallèle
 
 
 👉 Liens GitHub : *à compléter*
