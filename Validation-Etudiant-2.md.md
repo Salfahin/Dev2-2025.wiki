@@ -58,7 +58,7 @@ La gestion des erreurs est assurée notamment lors de la **saisie des dates** :
 
 Cette logique est présente aussi bien dans l’interface graphique que dans l’interface CLI.
 
-👉 Lien GitHub : *à compléter*
+👉 Lien GitHub : *https://github.com/Salfahin/Dev2-2025/commit/aa8daa6c73b0043f3a105c9fdfe9c64cb7c3a53c ligne: 40-46*
 
 ---
 
