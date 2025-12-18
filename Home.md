@@ -132,8 +132,7 @@
 
 #### 4.1 Testing
 *(++) Tests réalisés, politique de tests et code coverage.*
-
-- Aucun test automatisé pour l’instant  
+ 
 ---
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
@@ -153,7 +152,6 @@
 - JSON  
    
 5. *Testing*  
-Aucun test pour l’instant.  
    
 6. *Déploiement*  
    
