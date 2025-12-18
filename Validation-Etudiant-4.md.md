@@ -87,28 +87,51 @@ Cette architecture améliore la lisibilité du code, sa maintenabilité et facil
 
 ---
 
-## Séance 2 — @property (`@dataclass`, `@staticmethod`)
-
-Le projet utilise plusieurs décorateurs Python afin d’améliorer la lisibilité du code et de respecter les bonnes pratiques de programmation orientée objet.
+## Séance 2 — `@dataclass`, `@property`, `@staticmethod`
 
 ### Utilisation de `@dataclass`
-Les classes métier, telles que `Affaire` et `Personne`, sont définies comme des **classes de données**.  
-L’utilisation du décorateur `@dataclass` permet :
-- de générer automatiquement le constructeur,
-- de gérer les valeurs par défaut,
-- de rendre le code plus concis et lisible.
 
-Ce choix est particulièrement adapté à la modélisation des entités métier du projet.
+La classe métier `Affaire` est définie comme une **dataclass**.  
+Le décorateur `@dataclass` permet de :
+
+- générer automatiquement le constructeur (`__init__`) à partir des attributs,
+- gérer simplement les valeurs par défaut et les listes via `default_factory`,
+- améliorer la lisibilité et réduire le code répétitif.
+
+Ce choix est particulièrement pertinent pour représenter une entité métier contenant principalement des données structurées, tout en restant compatible avec une logique métier plus avancée (validation, conversion, calculs).
+
+Le hook `__post_init__` est utilisé afin de garantir que certaines valeurs initiales passent par les **setters**, même lors de l’instanciation automatique générée par la dataclass.
+
+---
+
+### Utilisation de `@property`
+
+Les attributs `etat` et `urgence` sont implémentés à l’aide du décorateur `@property`.  
+Ils reposent sur des attributs internes protégés (`_etat`, `_urgence`) afin de :
+
+- contrôler l’accès et la modification des valeurs,
+- centraliser la validation des états possibles,
+- empêcher l’affectation de valeurs incohérentes.
+
+Les setters associés vérifient que les valeurs assignées font partie d’un ensemble autorisé et lèvent une exception en cas d’erreur.  
+Cette approche renforce l’encapsulation et garantit l’intégrité des données métier tout au long du cycle de vie de l’objet.
+
+---
 
 ### Utilisation de `@staticmethod`
-Certaines méthodes sont définies comme statiques, notamment :
-- les méthodes de création d’objets à partir de dictionnaires (`from_dict`),
-- les méthodes utilitaires liées à la classe mais indépendantes d’une instance.
+
+La méthode `from_dict` est définie comme **méthode statique**, car :
+
+- elle est liée à la classe `Affaire` mais ne dépend pas d’une instance existante,
+- elle sert à construire un objet métier à partir de données brutes (JSON / dictionnaire),
+- elle encapsule la logique de transformation des données externes vers le modèle interne.
 
 L’utilisation de `@staticmethod` permet de :
-- clarifier les responsabilités des méthodes,
-- éviter une dépendance inutile à l’état de l’objet,
-- structurer proprement la logique de conversion des données.
+
+- clarifier le rôle de la méthode comme fabrique d’objets,
+- éviter toute dépendance inutile à l’état de l’instance,
+- structurer proprement la conversion dictionnaire → objet métier, y compris pour les objets imbriqués (`Personne`).
+
 
 **[`voici les setters et getters`](https://github.com/Salfahin/Dev2-2025/blob/main/core/models/affaire.py)**  
 ---
