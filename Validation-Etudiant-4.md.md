@@ -263,7 +263,7 @@ Fonctionnalités non réalisées par moi :
 ## Séance 3 — Git
 
 ### Utilisation de Git
-- Le projet contient **22 commits**, reflétant une évolution progressive du développement.
+- J'ai fais **19 commits**, reflétant une évolution progressive du développement.
 - Les commits ont été réalisés de manière régulière afin de suivre les différentes étapes du projet.
 - Une branche dédiée nommée **`Sébastien`** a été utilisée pour le développement.
 
