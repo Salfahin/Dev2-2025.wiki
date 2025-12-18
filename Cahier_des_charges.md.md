@@ -165,4 +165,4 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 *Chacun a fait des backlogs qu'on déplacent en "In progress" puis en "review". Un autre pouvait ensuite vérifier les reviews des autres.*
 
 ## 10. Annexes
-*Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
+*Diagramme [UML]() du projet.*
