@@ -144,3 +144,117 @@ classDiagram
     GestionnaireDonnees ..> Preuve : utilise
     ServiceRecherche ..> Affaire : consulte
 ```
+
+***Voici le diagramme que Sébastien a fait, il reprend l'ensemble des classes qu'il a crée :***
+```mermaid
+classDiagram
+    direction LR
+
+    %% =========================
+    %%          MODELS
+    %% =========================
+
+    class Affaire {
+        -string titre
+        -string date
+        -string lieu
+        -string type_affaire
+        -string description
+        -string responsables
+        -List~string~ photos
+        -string etat
+        -string urgence
+        -string path
+        -List~Personne~ personnes
+
+        +from_dict(data, path) Affaire
+        +to_dict() Dict
+        +nombre_victimes() int
+        +nombre_suspects() int
+        +nombre_temoins() int
+    }
+
+    class Personne {
+        -string role
+        -string nom
+        -string identité
+        -string adresse
+        -string contact
+        -string liens
+        -string historique
+
+        +from_dict(data) Personne
+        +to_dict() Dict
+    }
+
+    Affaire "1" *-- "0..*" Personne : contient
+
+
+    %% =========================
+    %%        INTERFACES
+    %% =========================
+
+    class StorageInterface {
+        <<interface>>
+        +save(data, filename) string
+        +load(filename) Dict
+        +delete(filename) void
+        +list_files() List~string~
+        +load_all() Dict
+    }
+
+    class AffaireRepositoryInterface {
+        <<interface>>
+        +get_all() List~Affaire~
+        +get_by_path(path) Affaire
+        +save(affaire) string
+        +delete(affaire) void
+    }
+
+
+    %% =========================
+    %%          SERVICES
+    %% =========================
+
+    class StorageService {
+        -string base_path
+
+        +save(data, filename) string
+        +load(filename) Dict
+        +delete(filename) void
+        +list_files() List~string~
+        +load_all() Dict
+    }
+
+    class AffaireService {
+        -StorageInterface storage
+
+        +get_all() List~Affaire~
+        +get_by_path(path) Affaire
+        +save(affaire) string
+        +delete(affaire) void
+        +trier_par_etat(affaires)
+        +affaires_classees(affaires)
+    }
+
+    StorageService ..|> StorageInterface
+    AffaireService ..|> AffaireRepositoryInterface
+    AffaireService --> StorageInterface
+    AffaireService --> Affaire
+
+
+    %% =========================
+    %%             GUI
+    %% =========================
+
+    class AccueilView
+    class NouvelleAffaireView
+    class OuvrirAffaireView
+    class ModifierAffaireView
+
+    AccueilView --> AffaireService
+    NouvelleAffaireView --> AffaireService
+    OuvrirAffaireView --> AffaireService
+    OuvrirAffaireView --> Affaire
+    ModifierAffaireView --> Affaire
+```
