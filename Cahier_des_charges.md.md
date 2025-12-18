@@ -148,38 +148,73 @@ Ajout d’un commentaire obligatoire expliquant la réouverture
 Horodatage automatique*
 
 ## 5. Contraintes techniques et autres
-**5.1 Langage et runtime**
 
-Python obligatoire
+Cette section présente les contraintes techniques imposées au projet. Ces contraintes conditionnent les choix d’architecture, les outils utilisés et les modalités de développement de l’application.
 
-Utilisation de from __future__ import annotations
-➜ nécessite Python ≥ 3.7 (idéalement ≥ 3.10 pour éviter les surprises de typage)
+---
 
-**5.2 Interface graphique**
+### 5.1 Langage et environnement d’exécution
 
-Interface développée exclusivement avec Tkinter
+- **Langage imposé :** Python  
+- **Version requise :** Python ≥ 3.7 (version ≥ 3.10 recommandée)
 
-**5.3 Scroll global**
+L’utilisation de l’instruction `from __future__ import annotations` impose une version minimale de Python 3.7 afin de garantir la compatibilité du typage différé et d’éviter les incohérences liées aux annotations de types.
 
-Scroll implémenté via :
+---
 
--Canvas
+### 5.2 Interface graphique
 
--Frame
+- L’interface utilisateur est développée **exclusivement à l’aide de la bibliothèque Tkinter**.
+- Aucun autre framework graphique (PyQt, wxPython, etc.) n’est utilisé.
 
--bindings globaux <MouseWheel>, <Button-4>, <Button-5>
+Cette contrainte garantit l’utilisation d’une bibliothèque standard, intégrée à Python, et favorise la portabilité de l’application.
 
-Contraintes associées :
+---
 
-Gestion différente selon OS :
+### 5.3 Gestion du défilement (scroll)
 
--Windows / macOS → MouseWheel
+Le défilement global de l’interface est implémenté à l’aide des composants suivants :
+- `Canvas`
+- `Frame`
+- Bindings globaux des événements souris (`<MouseWheel>`, `<Button-4>`, `<Button-5>`)
 
--Linux → Button-4/Button-5
+**Contraintes associées :**
+- La gestion du défilement dépend du système d’exploitation :
+  - **Windows / macOS :** événement `<MouseWheel>`
+  - **Linux :** événements `<Button-4>` et `<Button-5>`
+- Une adaptation spécifique est nécessaire afin d’assurer un comportement cohérent sur l’ensemble des plateformes ciblées.
+
+---
 
 ## 6. Données, stockage et intégration
-*Utilisation de classes, constantes, listes...*
-*Formats utilisés : JSON et la bibliothèque Tkinter*
+
+Cette section décrit la nature des données manipulées par l’application ainsi que les formats et mécanismes de stockage utilisés.
+
+---
+
+### 6.1 Structure des données
+
+- Utilisation de structures de données Python telles que :
+  - classes
+  - constantes
+  - listes et collections
+- Les données métier sont encapsulées dans des objets afin de faciliter la manipulation, la maintenance et l’évolution du code.
+
+---
+
+### 6.2 Formats de données et intégration
+
+- **Formats de fichiers utilisés :**
+  - JSON
+  - CSV
+- Ces formats sont utilisés pour :
+  - la persistance des données
+  - l’import et l’export d’informations
+- La bibliothèque **Tkinter** est utilisée pour l’intégration et l’affichage des données au sein de l’interface graphique.
+
+---
+
+
 
 ## 7. Livrables et échéances
 *Lister les livrables attendus (code, documentation, rapport, démo) et les jalons du projet.*
@@ -189,7 +224,46 @@ Gestion différente selon OS :
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
 
 ## 9. Ressources et responsabilités
-*Chacun a fait des backlogs qu'on déplacent en "In progress" puis en "review". Un autre pouvait ensuite vérifier les reviews des autres.*
+
+Cette section décrit les ressources nécessaires à la réalisation du projet ainsi que les responsabilités associées à chacune d’elles. Ces éléments garantissent le bon déroulement du développement, la qualité du produit final et la maintenabilité de l’application.
+
+---
+
+### 9.1 Ressources logicielles
+
+#### Langage de programmation
+- **Python** (version ≥ 3.x)
+
+**Responsabilités :**
+- Supporter la logique métier de l’application
+- Assurer la portabilité et la compatibilité multi-plateformes
+- Permettre une maintenance et une évolution facilitées du code
+
+---
+
+#### Bibliothèques et frameworks
+- **Bibliothèque standard Python** (ex. : Tkinter, os)
+- **Bibliothèques tierces** selon les besoins du projet
+
+**Responsabilités :**
+- Fournir les composants nécessaires à l’interface utilisateur
+- Simplifier l’accès aux fonctionnalités système
+- Accélérer le développement et réduire les risques d’erreurs
+
+---
+
+### 9.2 Ressources matérielles et techniques
+
+#### Dépôt GitHub
+
+**Responsabilités :**
+- Centraliser le code source du projet
+- Gérer l’historique des versions et les contributions
+- Faciliter la collaboration entre les intervenants
+- Assurer la traçabilité des modifications apportées au code
+
+---
+
 
 ## 10. Annexes
 *Diagramme [UML](https://github.com/Salfahin/Dev2-2025/wiki/Diagramme-UML) du projet.*
