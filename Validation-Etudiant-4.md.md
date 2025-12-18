@@ -110,7 +110,7 @@ L’utilisation de `@staticmethod` permet de :
 - éviter une dépendance inutile à l’état de l’objet,
 - structurer proprement la logique de conversion des données.
 
-voici deux exemple de **[`@staticmethod et de @dataclass`](7d7f86a4ac26ab1cded8a946d46be674b7716245)**  
+voici deux exemple de **[`@staticmethod et de @dataclass`](https://github.com/Salfahin/Dev2-2025/blob/main/core/models/affaire.py)**  
 ---
 
 ## Séance 2 — Containers
