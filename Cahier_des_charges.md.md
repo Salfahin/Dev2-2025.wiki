@@ -34,7 +34,8 @@ Réduction des doublons ou dossiers perdus.*
 ### 3.1. Fonctionnalités incluses
 
 - Interface graphique **simple** (widgets de base).
-- Gestion des données en **local** via fichiers (CSV / JSON / TXT).
+- Interface en ligne de commande 
+- Gestion des données en **local** via fichiers (JSON).
 - Actions de base :
   - Ajouter
   - Afficher
