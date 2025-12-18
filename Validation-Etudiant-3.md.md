@@ -10,7 +10,11 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Je n'ai pas participer à la rédaction du cahier de charge.*
+*Rédaction du point 5 :*
+
+-Utilisation des différents formats et bibliothèques
+
+-Recherches sur les contraintes techniques potentielles (différence entre windows et linux)
 
 ---
 
