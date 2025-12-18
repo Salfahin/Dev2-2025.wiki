@@ -30,6 +30,9 @@ Dans le cahier des charges, j’ai listé les fonctionnalités prévues, telles 
 - prévoir la suppression et la modification d’une affaire,  
 - organiser la gestion des données dans l’interface.
 
+### EPIC / User stories
+J'ai réaliser l'ensemble des EPIC et User stories
+
 ---
 
 # 2. Concevoir et modéliser une solution sur base d’un cahier des charges
