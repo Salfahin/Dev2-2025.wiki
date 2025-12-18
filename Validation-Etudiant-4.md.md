@@ -130,8 +130,6 @@ Les dictionnaires sont utilisés principalement pour :
 - la reconstruction des objets à partir des données chargées (`from_dict`),
 - la gestion des données provenant du système de stockage.
 
-**[`lien vers le commit`](https://github.com/Salfahin/Dev2-2025/commit/8704ed571eab098dfac2f3f799a199306cc10a75)**
-
 ---
 
 ## Séance 2 — Exceptions
@@ -184,8 +182,6 @@ Des fonctions lambda sont utilisées principalement dans l’interface graphique
 - transmettre des paramètres aux méthodes sans créer de fonctions intermédiaires.
 
 Cela permet un code plus concis et mieux lisible dans le cadre de la gestion des événements.
-
-**[`Lien GitHub`](https://github.com/Salfahin/Dev2-2025/tree/main/gui)** 
 
 ---
 
