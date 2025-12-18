@@ -59,6 +59,8 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 ### 3. Séance 1 — Base OO
 -Fonctionnalité des [affaires classées](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil.py) (ligne 33) - Permet d'accéder à l'interface des affaires classées
 
+-[Système de tri]() non utilisé des affaires 
+
 -Mise en couleur des boutons et des titres depuis un fichier [thème](https://github.com/Salfahin/Dev2-2025/blob/main/gui/theme.py). Ces ajouts ont été implémenté dans la page d'[accueil](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil_view.py).
 
 ### 4. Séance 2 — @property
