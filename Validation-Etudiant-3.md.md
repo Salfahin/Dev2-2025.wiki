@@ -11,7 +11,7 @@
 
 ### 1. Séance 1 — Cahier des charges
 
-Les sections sur lesquelles j'ai travaillées sont les points **5 – Contraintes techniques**, **6 – Données, stockage et intégration**, **9 – Ressources et responsabilités**.
+Les sections sur lesquelles j'ai travaillé sont les points **5 – Contraintes techniques**, **6 – Données, stockage et intégration**, **9 – Ressources et responsabilités**.
 
 ---
 
@@ -23,7 +23,7 @@ Le langage de programmation **Python** a été imposé comme technologie princip
 
 L’interface graphique est développée exclusivement à l’aide de la bibliothèque **Tkinter**, choisie pour sa disponibilité native dans Python et sa portabilité multi-plateformes. Ce choix implique également des contraintes spécifiques liées à la gestion de l’interface et des événements utilisateurs.
 
-Une attention particulière a été portée à la gestion du défilement global (scroll). Celui-ci repose sur l’utilisation combinée des composants `Canvas` et `Frame`, ainsi que sur des bindings spécifiques aux événements souris. J’ai pris en compte les différences de comportement entre les systèmes d’exploitation (Windows, macOS et Linux) afin d’assurer une expérience utilisateur cohérente.
+On a eu des différences entre plusieurs os au niveau de la gestion du défilement global (scroll). Celui-ci repose sur l’utilisation combinée des composants `Canvas` et `Frame`, ainsi que sur des bindings spécifiques aux événements souris. J’ai pris en compte les différences de comportement entre les systèmes d’exploitation (Windows, macOS et Linux) afin d’assurer une expérience utilisateur cohérente.
 
 ---
 
@@ -46,8 +46,6 @@ Enfin, j’ai identifié et décrit les ressources nécessaires à la réalisati
 Sur le plan logiciel, le projet repose sur le langage Python et sur sa bibliothèque standard, notamment Tkinter et les modules système. Ces ressources assurent la mise en œuvre de la logique métier et de l’interface utilisateur.
 
 Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHub** constitue un élément central du projet. Celui-ci permet de centraliser le code source, de gérer les versions, de suivre les évolutions et de faciliter la collaboration entre les différents intervenants.
-
-Cette structuration des ressources et des responsabilités contribue à la qualité du projet, à sa maintenabilité et à sa pérennité.
 
 ---
 
