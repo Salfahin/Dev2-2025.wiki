@@ -292,5 +292,5 @@ Le projet aboutit à une application fonctionnelle et utilisable sous forme de s
 ---
 
 # Dernière mise à jour  
-*17/12/2025*
+*18/12/2025*
 
