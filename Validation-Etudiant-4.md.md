@@ -110,7 +110,7 @@ L’utilisation de `@staticmethod` permet de :
 - éviter une dépendance inutile à l’état de l’objet,
 - structurer proprement la logique de conversion des données.
 
-voici deux exemple de **[`@staticmethod et de @dataclass`](https://github.com/Salfahin/Dev2-2025/blob/main/core/models/affaire.py)**  
+**[`voici les setters et getters`](https://github.com/Salfahin/Dev2-2025/blob/main/core/models/affaire.py)**  
 ---
 
 ## Séance 2 — Containers
@@ -174,7 +174,7 @@ Ces décorateurs permettent :
 - de clarifier les responsabilités des méthodes,
 - d’améliorer la maintenabilité du projet.
 
-**[`Lien GitHub`](https://github.com/Salfahin/Dev2-2025/commit/8704ed571eab098dfac2f3f799a199306cc10a75)** 
+voici deux exemples de décorateurs **[`@dataclass et @staticmethod`](https://github.com/Salfahin/Dev2-2025/blob/main/core/models/affaire.py)** 
 ---
 
 ### Fonctions lambda
