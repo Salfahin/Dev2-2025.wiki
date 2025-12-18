@@ -10,15 +10,46 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Rédaction du point 5 :*
 
--Utilisation des différents formats et bibliothèques
-
--Recherches sur les contraintes techniques potentielles (différence entre windows et linux)
+Les sections sur lesquelles j'ai travaillées sont les points **5 – Contraintes techniques**, **6 – Données, stockage et intégration**, **9 – Ressources et responsabilités**.
 
 ---
 
-## Concevoir et modéliser une solution sur base d’un cahier des charges
+## Point 5 – Contraintes techniques et autres
+
+J’ai défini les contraintes techniques du projet afin de cadrer les choix de développement et d’assurer la cohérence globale de l’application.
+
+Le langage de programmation **Python** a été imposé comme technologie principale, avec une version minimale requise (Python ≥ 3.7) afin de garantir la compatibilité avec les fonctionnalités de typage avancées, notamment l’utilisation de `from __future__ import annotations`.
+
+L’interface graphique est développée exclusivement à l’aide de la bibliothèque **Tkinter**, choisie pour sa disponibilité native dans Python et sa portabilité multi-plateformes. Ce choix implique également des contraintes spécifiques liées à la gestion de l’interface et des événements utilisateurs.
+
+Une attention particulière a été portée à la gestion du défilement global (scroll). Celui-ci repose sur l’utilisation combinée des composants `Canvas` et `Frame`, ainsi que sur des bindings spécifiques aux événements souris. J’ai pris en compte les différences de comportement entre les systèmes d’exploitation (Windows, macOS et Linux) afin d’assurer une expérience utilisateur cohérente.
+
+---
+
+## Point 6 – Données, stockage et intégration
+
+J’ai également formalisé la manière dont les données sont structurées et manipulées au sein de l’application.
+
+Les données métier sont organisées à l’aide de **classes Python**, complétées par des constantes et des collections adaptées. Cette approche orientée objet permet une meilleure lisibilité du code, une maintenance facilitée et une évolution plus simple des fonctionnalités.
+
+Pour le stockage et l’échange des données, j’ai retenu l’utilisation de formats standards tels que **JSON** et **CSV**. Ces formats ont été choisis pour leur simplicité, leur lisibilité et leur compatibilité avec l’écosystème Python.
+
+L’intégration des données dans l’application est assurée via l’interface graphique Tkinter, permettant leur affichage, leur modification et leur gestion directe par l’utilisateur.
+
+---
+
+## Point 9 – Ressources et responsabilités
+
+Enfin, j’ai identifié et décrit les ressources nécessaires à la réalisation du projet, ainsi que les responsabilités associées à chacune d’elles.
+
+Sur le plan logiciel, le projet repose sur le langage Python et sur sa bibliothèque standard, notamment Tkinter et les modules système. Ces ressources assurent la mise en œuvre de la logique métier et de l’interface utilisateur.
+
+Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHub** constitue un élément central du projet. Celui-ci permet de centraliser le code source, de gérer les versions, de suivre les évolutions et de faciliter la collaboration entre les différents intervenants.
+
+Cette structuration des ressources et des responsabilités contribue à la qualité du projet, à sa maintenabilité et à sa pérennité.
+
+---
 
 ### 2. Séance 1 — Diagramme UML
 *Je n'ai pas participer à la conception du diagramme UML.*
