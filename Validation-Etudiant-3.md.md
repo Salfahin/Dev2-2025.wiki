@@ -59,7 +59,7 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 ### 3. Séance 1 — Base OO
 -Fonctionnalité des [affaires classées](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil.py) (ligne 33) - Permet d'accéder à l'interface des affaires classées
 
--[Système de tri]() non utilisé des affaires 
+-[Système de tri](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) non utilisé des affaires. Suite à un problème de connexion via les PCs de l'ephec, je n'ai pas pu implémenter mon filtre. Le filtre utilisé actuellement a été réalisée par un autre membre du groupe.
 
 -Mise en couleur des boutons et des titres depuis un fichier [thème](https://github.com/Salfahin/Dev2-2025/blob/main/gui/theme.py). Ces ajouts ont été implémenté dans la page d'[accueil](https://github.com/Salfahin/Dev2-2025/blob/main/gui/accueil_view.py).
 
