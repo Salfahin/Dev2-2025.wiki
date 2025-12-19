@@ -51,14 +51,13 @@ Ces containers permettent une gestion efficace et lisible des données.
 
 ## 6. Séance 2 — Exceptions
 
-La gestion des erreurs est assurée notamment lors de la **saisie des dates** :
-- Validation stricte du format `YYYY-MM-DD HH:MM`
-- Refus des dates impossibles (jour 32, heure 25, minute > 59, etc.)
-- Utilisation de `ValueError` capturées pour informer clairement l’utilisateur
+Dans le cadre du projet, une exception personnalisée nommée ArmeValidationError a été créée afin de gérer les erreurs liées à la validation des données d’une arme.
 
-Cette logique est présente aussi bien dans l’interface graphique que dans l’interface CLI.
+Cette exception est définie dans le fichier core/models/arme.py (lignes 4-5). Elle est levée (raise) dans les setters de la classe Arme lorsque les règles métier ne sont pas respectées, par exemple lorsqu’un type d’arme est renseigné sans nom ou sans numéro de série.
 
-👉 Lien GitHub : *https://github.com/Salfahin/Dev2-2025/commit/aa8daa6c73b0043f3a105c9fdfe9c64cb7c3a53c ligne: 40-46*
+L’exception est ensuite attrapée (try / except) dans les vues graphiques lors de l’ajout ou de la modification d’une arme, ce qui permet d’afficher un message d’erreur clair à l’utilisateur sans interrompre l’exécution du programme.
+
+L’utilisation d’une exception personnalisée permet de centraliser les règles métier, d’assurer la cohérence des données et d’améliorer la robustesse de l’application.
 
 ---
 
