@@ -21,17 +21,18 @@ Ce diagramme avait pour but d’identifier les principales classes (Affaire, Per
 ---
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+https://github.com/Salfahin/Dev2-2025/commit/f913567c011a1cadd1cc42ab5d46bb5acaf6375a#diff-2f815ef8115ebb5442f594084af360fa3b214671b8ba037c6cbadffcd9409465  <br>
+Class Arme qui contient tout ses attributs.<br>
 
-👉 Lien GitHub : *à compléter*
+on récupere les données fourni par l'utilisateur dans l'interface graphique pour creer une instance d'Arme
+<img width="645" height="397" alt="image" src="https://github.com/user-attachments/assets/ee1618a0-20ad-4e0d-af0b-2cd026a55a2e" />
+
 
 ---
 
 ## 4. Séance 2 — @property
-Je n'ai pas utlisé de décorateur @property
+<img width="667" height="652" alt="image" src="https://github.com/user-attachments/assets/06618c51-970f-42fc-91db-64c8f7fe873a" />
 
-👉 Lien GitHub : *à compléter*
 
 ---
 
@@ -53,11 +54,16 @@ Ces containers permettent une gestion efficace et lisible des données.
 
 Dans le cadre du projet, une exception personnalisée nommée ArmeValidationError a été créée afin de gérer les erreurs liées à la validation des données d’une arme.
 
-Cette exception est définie dans le fichier core/models/arme.py (lignes 4-5). Elle est levée (raise) dans les setters de la classe Arme lorsque les règles métier ne sont pas respectées, par exemple lorsqu’un type d’arme est renseigné sans nom ou sans numéro de série.
+Cette exception est définie dans le fichier core/models/arme.py (lignes 4-5).
+<img width="372" height="58" alt="image" src="https://github.com/user-attachments/assets/c62edc5d-15c2-4b01-a0d0-e0511926d7ef" />
+ Elle est levée (raise) dans les setters de la classe Arme lorsque les règles métier ne sont pas respectées, par exemple lorsqu’un type d’arme est renseigné sans nom ou sans numéro de série.
+<img width="729" height="383" alt="image" src="https://github.com/user-attachments/assets/d2b9dea7-1b70-4f47-9532-4419853f94a3" />
 
-L’exception est ensuite attrapée (try / except) dans les vues graphiques lors de l’ajout ou de la modification d’une arme, ce qui permet d’afficher un message d’erreur clair à l’utilisateur sans interrompre l’exécution du programme.
 
-L’utilisation d’une exception personnalisée permet de centraliser les règles métier, d’assurer la cohérence des données et d’améliorer la robustesse de l’application.
+L’exception est ensuite attrapée (try / except) dans les vues graphiques lors de l’ajout ou de la modification d’une arme, ce qui permet d’afficher un message d’erreur clair à l’utilisateur sans interrompre l’exécution du programme.<br>
+<img width="681" height="639" alt="image" src="https://github.com/user-attachments/assets/cef853b8-8e32-462c-a0b6-a080d77ad447" />
+
+
 
 ---
 
@@ -83,12 +89,8 @@ La méthode from_dict est définie comme @staticmethod car elle permet de créer
 ---
 
 ## 8. Séance 3 — Spécifications et tests unitaires
+<img width="759" height="713" alt="image" src="https://github.com/user-attachments/assets/79848e6f-45fc-4aaa-9ad0-fdc4d7149fa1" />
 
-Des spécifications fonctionnelles ont été définies, notamment pour :
-- La création et la modification d’une affaire
-- Le filtrage multi-critères (mot-clé, lieu, date, personnes)
-
-Des tests unitaires ont été réalisés afin de vérifier la validité des traitements critiques, en particulier la gestion des dates et des filtres.
 
 👉 Lien GitHub : *à compléter*
 
@@ -97,19 +99,19 @@ Des tests unitaires ont été réalisés afin de vérifier la validité des trai
 ## 9. Séance 3 — Participation au projet
 
 ### Apport pratique
-- Modification du code de **création et modification des affaires**
+- Conspection du projet dans une interface en ligne de commande
 - Ajout de la possibilité de **classer une affaire**
 - Mise en place d’un **format de date unique et cohérent**
 - Gestion des dates impossibles dans la GUI et la CLI
-- Implémentation d’un **filtrage avancé cumulatif**
-
-En complément des fonctionnalités principales, j’ai également travaillé sur plusieurs **améliorations de détail**, visant à améliorer l’ergonomie et l’expérience utilisateur de l’application :
-
+- Implémentation d’un **filtrage avancé**
+- Ajout/suppression d'armes dans une affaire 
 - Possibilité de **supprimer une affaire** depuis l’interface
 - Gestion de la **suppression de personnes impliquées** lors de la modification d’une affaire
 - Ajout du **scroll à la molette** dans les différentes fenêtres popup (filtrage, sélection des personnes, modification)
 - Correction de comportements bloquants liés à l’affichage et à la navigation entre les fenêtres
+- Modification du code de **création et modification des affaires**(exemple : les états des affaires, pour que sur toutes les différentes interfaces cela soit cohérents)
 
+En complément des fonctionnalités principales, j’ai également travaillé sur plusieurs **améliorations de détail**, visant à améliorer l’ergonomie et l’expérience utilisateur de l’application :
 Ces ajustements, bien que discrets, contribuent à rendre l’application plus fluide, intuitive et robuste.
 
 
@@ -140,7 +142,7 @@ Git a été utilisé pour :
 - Architecture orientée objet cohérente et évolutive
 - Travail approfondi sur les **détails ergonomiques** de l’application (suppression dynamique, scroll fluide, gestion des fenêtres popup)
 - Amélioration de l’expérience utilisateur sans impacter la structure globale du projet
-- Utilisation d'une branche en parallèle
+
 
 
 👉 Liens GitHub : *à compléter*
