@@ -66,11 +66,19 @@ L’utilisation d’une exception personnalisée permet de centraliser les règl
 Plusieurs fonctionnalités avancées ont été mises en œuvre :
 
 - **Expressions régulières** : nettoyage et normalisation du texte pour le filtrage
-- **Fonctions lambda** : tri et filtrage des collections
-- **Filtres et maps** : application de critères multiples sur les affaires
-- **Normalisation Unicode** : suppression des accents pour une recherche robuste
+-enum https://github.com/Salfahin/Dev2-2025/commit/27413beb2889a5f6140e4464fba70e434f1f27a3#diff-fe4c6e543bb224b046d34d6c9c3f9600162e576dc2512c670e91998dff2511a1 <br>ligne (cli.py 175-181)<br>
+utilisation pour afficher en ligne de commande chaque arme dans l'affaire avec un indice commençant à 1
+<img width="889" height="201" alt="image" src="https://github.com/user-attachments/assets/128c4b0c-c399-421d-8860-3a654af848f0" /> <br>
+- sort() et fonction lambda: https://github.com/Salfahin/Dev2-2025/commit/150914ce127ac16df4364269d0be06b479f4345d#diff-6345f6419ba978e1175fa9ea6e33ea47b2efbad00bf90e3136717146c0347599 <br> ligne(filtrage.py 233-237) <br>
+sort() permet de parcourir chaque élément de la liste "personnes" et de la trier, dans ce cas si on la trie via un paramètre grâce à la fonction lambda qui nous permet de trier sur le 1er indice <br>
+<img width="869" height="151" alt="image" src="https://github.com/user-attachments/assets/c9b74dfa-5f77-4da0-b6fc-bab394bf420b" /> <br>
 
-👉 Liens GitHub : *à compléter (3 liens)*
+décorateur @staticmethod :  https://github.com/Salfahin/Dev2-2025/commit/f913567c011a1cadd1cc42ab5d46bb5acaf6375a#diff-2f815ef8115ebb5442f594084af360fa3b214671b8ba037c6cbadffcd9409465  <br> ligne (arme.py 78-87) <br>
+La méthode from_dict est définie comme @staticmethod car elle permet de créer une instance de la classe à partir de données externes sans dépendre d’un objet déjà existant ni de l’état de la classe. Elle est donc logiquement liée à la classe mais indépendante des instances. 
+
+<img width="631" height="284" alt="image" src="https://github.com/user-attachments/assets/c124a908-33a6-4f52-9828-74d4c19e2f7c" />
+
+
 
 ---
 
