@@ -110,13 +110,10 @@ La méthode from_dict est définie comme @staticmethod car elle permet de créer
 - Ajout du **scroll à la molette** dans les différentes fenêtres popup (filtrage, sélection des personnes, modification)
 - Correction de comportements bloquants liés à l’affichage et à la navigation entre les fenêtres
 - Modification du code de **création et modification des affaires**(exemple : les états des affaires, pour que sur toutes les différentes interfaces cela soit cohérents)
+- Harmonisation des comportements entre interface graphique et CLI
 
 En complément des fonctionnalités principales, j’ai également travaillé sur plusieurs **améliorations de détail**, visant à améliorer l’ergonomie et l’expérience utilisateur de l’application :
 Ces ajustements, bien que discrets, contribuent à rendre l’application plus fluide, intuitive et robuste.
-
-
-### Apport organisationnel
-- Harmonisation des comportements entre interface graphique et CLI
 
 ---
 
