@@ -89,12 +89,12 @@ Les erreurs potentielles, comme les saisies incorrectes ou les problèmes de fic
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+ 
+-[*filtres*](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (lignes 34-55)
+
+-[*fonctions lambda*](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (lignes 62-72)
+ 
+-[*décorateurs*](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (de type property)(lignes 5-23)
 
 ---
 
