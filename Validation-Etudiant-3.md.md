@@ -70,16 +70,19 @@ Cette étape a servi de base pour structurer le code Python et assurer une organ
 ### 4. Séance 2 — @property
 
 Cette approche permet de contrôler l’accès aux attributs des classes, d’assurer la cohérence des données et de respecter les principes de l’encapsulation.
+[lien](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (lignes 9-27)
 
 ### 5. Séance 2 — Containers
 
 Les containers Python tels que les listes et les dictionnaires sont utilisés pour stocker et manipuler les données du projet.
 Des structures d’itération permettent de parcourir ces collections afin d’afficher, filtrer ou modifier les informations.
+[lien](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (lignes 30-55)
 
 ### 6. Séance 2 — Exception
 
 j’ai intégré la gestion des exceptions afin de rendre l’application plus fiable.
 Les erreurs potentielles, comme les saisies incorrectes ou les problèmes de fichiers, sont gérées à l’aide de blocs try/except.
+[lien](https://github.com/Salfahin/Dev2-2025/blob/main/gui/filtre_v2.py) (lignes 35-55/63-72)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
