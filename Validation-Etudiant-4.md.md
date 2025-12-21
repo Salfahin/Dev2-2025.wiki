@@ -243,7 +243,7 @@ Les tests sont regroupés dans des classes dédiées (`TestAffaire`, `TestPerson
 ## Séance 3 — Participation
 
 ### En pratique
-J’ai réalisé l’ensemble du développement du projet, notamment :
+Voici les parties que j'ai rédigée :
 - la mise en place de l’architecture orientée objet,
 - la création des classes métier (`Affaire`, `Personne`),
 - le développement de la logique métier (`AffaireService`),
