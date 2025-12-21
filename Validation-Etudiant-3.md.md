@@ -50,7 +50,9 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 ---
 
 ### 2. Séance 1 — Diagramme UML
-*Je n'ai pas participer à la conception du diagramme UML.*
+Lors de cette séance, j’ai participé à la conception du diagramme UML du projet.
+Le diagramme permet d’identifier les principales classes, leurs attributs, leurs méthodes ainsi que les relations entre elles.
+Cette étape a servi de base pour structurer le code Python et assurer une organisation claire de l’application.
 
 ---
 
@@ -66,16 +68,18 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 -Fonctionnalité pour récupérer les [logs](https://github.com/Salfahin/Dev2-2025/blob/main/core/logging_config.py) de l'application (actuellement non fonctionnels).
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+Cette approche permet de contrôler l’accès aux attributs des classes, d’assurer la cohérence des données et de respecter les principes de l’encapsulation.
 
 ### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+
+Les containers Python tels que les listes et les dictionnaires sont utilisés pour stocker et manipuler les données du projet.
+Des structures d’itération permettent de parcourir ces collections afin d’afficher, filtrer ou modifier les informations.
 
 ### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+j’ai intégré la gestion des exceptions afin de rendre l’application plus fiable.
+Les erreurs potentielles, comme les saisies incorrectes ou les problèmes de fichiers, sont gérées à l’aide de blocs try/except.
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
