@@ -50,7 +50,7 @@ Sur le plan technique et organisationnel, l’utilisation d’un **dépôt GitHu
 ---
 
 ### 2. Séance 1 — Diagramme UML
-Lors de cette séance, j’ai participé à la conception du diagramme UML du projet.
+
 Le diagramme permet d’identifier les principales classes, leurs attributs, leurs méthodes ainsi que les relations entre elles.
 Cette étape a servi de base pour structurer le code Python et assurer une organisation claire de l’application.
 
