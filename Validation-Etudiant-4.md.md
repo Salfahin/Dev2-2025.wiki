@@ -160,13 +160,6 @@ Voici les parties que j'ai rédigée :
 - la création de l’interface graphique
 - l’écriture des tests unitaires sauf test_arme.py
 
-Fonctionnalités non réalisées par moi :  
-- le bouton **Modifier une affaire**,  
-- le bouton **Affaire classée**,
-- le bouton **filtrage**,
-- le bouton **supprimer**,
-- l'interface en **ligne de commande**
-
 ---
 
 ## Séance 3 — Git
